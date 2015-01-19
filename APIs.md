@@ -171,6 +171,8 @@ Questa API serve a recuperare la lista degli appelli d'esame ai quali uno studen
 > Come posso prenotare uno studente ad un appello disponibile?
 
 Questa API serve a effettuare la prenotazione dello studente ad un appello disponibile.
+
+ATTENZIONE: questa API sarà implementata dalla versione 1.1 di queste API. La versione 1.0 NON implementa questo servizio.
 ### Nome
 `enrollExam`
 ### Metodo
