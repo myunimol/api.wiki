@@ -11,6 +11,10 @@ L'applicativo che fornisce i webservices dovrebbe essere installato sul server d
 
 **Ovviamente non è detto che ciò accada.**
 
+Infatti per il momento i servizi rispondono al seguente endpoint
+
+**`https://myunimol.it/api`**
+
 # Specifica API
 
 Seguono le specifiche delle API.
