@@ -147,7 +147,7 @@ Questa API serve a recuperare la lista degli appelli d'esame ai quali uno studen
   "exams": [
     {
       "name": "Filologia romanza",
-      "cfu": 6,
+      "cfu": 0,
       "professor": "Roberto De Benedictis",
       "date": "12/12/2015",
       "expiringDate": "1/12/2015",
@@ -158,7 +158,7 @@ Questa API serve a recuperare la lista degli appelli d'esame ai quali uno studen
     },
     {
       "name": "Scienze delle scienze",
-      "cfu": 12,
+      "cfu": 0,
       "professor": "Andrea De Robertis",
       "date": "12/12/2015",
       "expiringDate": "1/12/2015",
@@ -170,6 +170,7 @@ Questa API serve a recuperare la lista degli appelli d'esame ai quali uno studen
   ]
 }
 ```
+### cfu è deprecato e restituirà sempre 0
 ------------------------
 ## enrollExam
 > Come posso prenotare uno studente ad un appello disponibile?
