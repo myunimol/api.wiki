@@ -170,7 +170,7 @@ Questa API serve a recuperare la lista degli appelli d'esame ai quali uno studen
   ]
 }
 ```
-### cfu è deprecato e restituirà sempre 0
+* cfu è deprecato e restituirà sempre 0 *
 ------------------------
 ## enrollExam
 > Come posso prenotare uno studente ad un appello disponibile?
