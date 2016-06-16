@@ -527,6 +527,44 @@ Questa API consente di ottenere informazioni riguardanti le tasse da pagare o pa
 }
 ```
 ------------------------
+## listCareeers
+> Come gestisco uno studente che ha più di una carriera?
+
+Questa API consente di ottenere la lista delle carriere di uno studente. Qualora l'utente avesse solo una carriera, ritorna un array vuoto.
+Con l'introduzione di questa API, tutte le API sopra esposte accettano il parametro opzionale `careerId`, ossia il valore `id` restituito da questa API. Senza tale parametro opzionale, di default verrà sottointesa l'ultima carrera disponibile per lo studente.
+### Nome
+`listCareers`
+### Metodo
+`POST`
+### Parametri
+`username`|`password`|`token`
+----------|----------|------
+*Lo username dell'utente su esse3*|*La password dell'utente su esse3*|*Il token che identifica il client sul server dei webservices*
+### Risposta
+`200` *Informazioni estratte correttamente*
+### Esempi
+```json
+{
+  "result": "success",
+  "careers": [
+    {
+      "corsoDiStudio": "Bioscienze e territorio",
+      "id": "64650",
+      "matricola": "155831",
+      "stato": "Attivo",
+      "tipoCorso": "Corso di Dottorato"
+    },
+    {
+      "corsoDiStudio": "INFORMATICA",
+      "id": "47546",
+      "matricola": "141593",
+      "stato": "Cessato - Cons. Titolo",
+      "tipoCorso": "Corso di Laurea"
+    }
+  ]
+}
+```
+------------------------
 # Risposte comuni
 Di seguito alcune delle risposte che possono essere data da uno dei servizi web
 ## Richiesta non ben formata o malposta
