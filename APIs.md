@@ -527,7 +527,7 @@ Questa API consente di ottenere informazioni riguardanti le tasse da pagare o pa
 }
 ```
 ------------------------
-## listCareeers
+## listCareers
 > Come gestisco uno studente che ha più di una carriera?
 
 Questa API consente di ottenere la lista delle carriere di uno studente. Qualora l'utente avesse solo una carriera, ritorna un array vuoto.
