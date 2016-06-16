@@ -21,4 +21,6 @@
     * [`getNewsBoard`](#getnewsboard)
   7. Tasse
     * [`getTaxes`](#gettaxes)
+  8. Elenco carriere
+    * [`listCareers`](#listCareers)
 3. [Risposte comuni](#risposte-comuni)
