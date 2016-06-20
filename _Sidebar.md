@@ -22,5 +22,5 @@
   7. Tasse
     * [`getTaxes`](#gettaxes)
   8. Elenco carriere
-    * [`listCareers`](#listCareers)
+    * [`listCareers`](#listcareers)
 3. [Risposte comuni](#risposte-comuni)
